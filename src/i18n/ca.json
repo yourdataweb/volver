@@ -1,0 +1,210 @@
+{
+  "lang": "ca",
+  "locale": "ca_ES",
+  "ogLocale": "ca_ES",
+  "pathPrefix": "./",
+  "countryName": "Espanya",
+  "brand_sub": "Botiga de regals · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La botiga",
+    "s2": "Què hi trobaràs",
+    "s3": "Com comprar",
+    "s4": "Darrere el taulell",
+    "s5": "Opinions",
+    "contact": "Contacte",
+    "skip": "Ves al contingut principal",
+    "label": "Navegació principal"
+  },
+  "hero": {
+    "eyebrow": "Plaça de Miró de Montgrós · Vilanova i la Geltrú",
+    "title": "Volver, botiga de regals a Vilanova",
+    "subtitle": "Volver és botiga de regals a Plaça de Miró de Montgrós, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Trucar a la botiga",
+    "ctaSecondary": "Com arribar-hi",
+    "fact1": "Botiga de regals a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "Veure la fitxa a Google",
+    "photoAlt": "Interior de botiga de regals Volver",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La botiga",
+    "title": "Botiga de regals de barri, amb tracte directe",
+    "lead": "Volver és botiga de regals a Plaça de Miró de Montgrós, a Vilanova i la Geltrú.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. Volver treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Plaça de Miró de Montgrós",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "Què hi trobaràs",
+    "title": "Què s'hi fa",
+    "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
+    "items": {
+      "p1": {
+        "title": "Atenció al client",
+        "text": "Tracte directe amb qui fa la feina, sense intermediaris."
+      },
+      "p2": {
+        "title": "Servei a Vilanova",
+        "text": "Treball a la ciutat i a la comarca del Garraf."
+      },
+      "p3": {
+        "title": "Pressupost clar",
+        "text": "Es diu què es farà i quant costarà abans de començar."
+      },
+      "p4": {
+        "title": "Feina acabada",
+        "text": "Es repassa el resultat amb el client abans de donar-ho per tancat."
+      },
+      "p5": {
+        "title": "Disponibilitat",
+        "text": "Es pot trucar per consultar disponibilitat o resoldre un dubte."
+      },
+      "p6": {
+        "title": "Seguiment",
+        "text": "Si cal tornar-hi, es fa sense complicacions."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Com comprar",
+    "title": "Com funciona",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "items": {
+      "s1": {
+        "title": "Truques",
+        "text": "S'explica què necessites i per a quan."
+      },
+      "s2": {
+        "title": "Es concreta",
+        "text": "Es diu què es farà, amb quin cost i quin dia."
+      },
+      "s3": {
+        "title": "Es fa la feina",
+        "text": "Amb el temps acordat i sense sorpreses."
+      },
+      "s4": {
+        "title": "Es revisa",
+        "text": "Es comprova el resultat abans de donar-ho per acabat."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Darrere el taulell",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "Si tens un dubte, truca abans de venir: es pot resoldre per telèfon en menys temps.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Opinions",
+    "title": "El que diuen els clients",
+    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+    "starsLabel": "{n} de 5 estrelles",
+    "reviewsWord": "opinions",
+    "onGoogle": "a Google",
+    "readAll": "Llegir totes les opinions",
+    "items": {
+      "r1": {
+        "text": "I'm a customer of Volver. It's a truly charming place. It has different areas, decorated with an artist's flair.",
+        "author": "Rita",
+        "meta": "10 months ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "It's a very nice place, everything is very well maintained and tastefully decorated. The products are well-priced and in good condition.",
+        "author": "Blanca F",
+        "meta": "11 months ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Un lloc de confiança, recomanable.",
+        "author": "Client de Google",
+        "meta": "Fa un any",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacte",
+    "title": "Passa per la botiga de regals o truca",
+    "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
+    "addressLabel": "Adreça",
+    "phoneNote": "Trucada directa a la botiga.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Fitxa a Google",
+    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+    "mapLoad": "Carregar el mapa",
+    "mapTitle": "Mapa amb la ubicació de la botiga",
+    "ctaCall": "Trucar a la botiga",
+    "ctaDirections": "Indicacions",
+    "whatsappCta": "Escriure per WhatsApp"
+  },
+  "footer": {
+    "tagline": "Botiga de regals a Plaça de Miró de Montgrós, Vilanova i la Geltrú.",
+    "navTitle": "Seccions",
+    "contactTitle": "Contacte",
+    "legalTitle": "Informació",
+    "siteLink": "Fitxa a Google",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+  },
+  "meta": {
+    "title": "Volver · Volver, botiga de regals a Vilanova · Vilanova i la Geltrú",
+    "description": "Botiga de regals a Plaça de Miró de Montgrós, Vilanova i la Geltrú. Volver, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "Volver, botiga de regals a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Botiga de regals · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Galetes",
+    "accept": "Acceptar",
+    "reject": "Només essencials",
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+  },
+  "a11y": {
+    "langSwitch": "Canvi d'idioma",
+    "menuToggle": "Obre el menú"
+  },
+  "offer": {
+    "kicker": "L'hem feta per al teu negoci",
+    "title": "Només has de decidir si la vols.",
+    "lead": "",
+    "priceWasLabel": "Fer-la des de zero",
+    "priceWas": "800 – 1.800 € + manteniment",
+    "priceNowLabel": "Amb nosaltres",
+    "priceNow": "120 €",
+    "priceNowNote": "l'any + IVA",
+    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "features": [
+      "Tres idiomes: català, castellà i anglès",
+      "Preparada per a Google i per als assistents d'IA",
+      "Les teves opinions reals de Google, ja incloses",
+      "Feta per al mòbil, la tauleta i l'ordinador"
+    ],
+    "until": "En línia fins al",
+    "days": "Queden {n} dies",
+    "cta": "Me la quedo",
+    "ctaPhone": "Truca i queda-te-la",
+    "ctaMail": "Escriu-nos i queda-te-la",
+    "contact": "Parla amb algú de l'equip",
+    "call": "Truca'ns",
+    "close": "Tanca",
+    "pill": "Què passa amb aquesta web?",
+    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
+    "termsLabel": "Condicions",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
