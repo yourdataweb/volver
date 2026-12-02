@@ -557,24 +557,39 @@ for (const l of LANGS) {
   ok(mapAfter > 0, `[${l.code}] map loads after accepting cookies`, String(mapAfter));
 
 
-  /* The offer backdrop must dim the page, not erase it. It shipped at blur(3px),
-     which made the site behind the panel unreadable; 1px keeps the separation
-     and still lets the visitor recognise their own page. */
+  /* The offer must never gate the page. The backdrop this used to assert is gone:
+     the card has no overlay and appears only after the first 30 % scroll or 5 s.
+     What matters now is behaviour — the page keeps scrolling while the card is up,
+     and one of the two offer surfaces is always mounted. */
   {
-    const bd = await page.evaluate(() => {
-      const b = document.querySelector(".sm-offer__backdrop");
-      if (!b) return null;
-      const cs = getComputedStyle(b);
+    const offer = await page.evaluate(async () => {
+      const card = document.getElementById("sm-offer-card");
+      const bar = document.getElementById("sm-offer-bar");
+      const shown = (el) => !!el && getComputedStyle(el).display !== "none" &&
+        getComputedStyle(el).visibility !== "hidden";
+      const before = window.scrollY;
+      window.scrollBy({ top: 320, behavior: "instant" });
+      await new Promise((r) => setTimeout(r, 60));
+      const scrolled = window.scrollY > before;
+      window.scrollTo({ top: 0, behavior: "instant" });
       return {
-        blur: (cs.backdropFilter || cs.webkitBackdropFilter || "none").trim(),
-        bg: cs.backgroundColor,
+        hasCard: !!card,
+        hasBar: !!bar,
+        backdrop: !!document.querySelector(".sm-offer__backdrop, .om__backdrop"),
+        pointerThrough: card ? getComputedStyle(card).pointerEvents === "none" : null,
+        bodyOverflow: getComputedStyle(document.body).overflow,
+        scrolled,
       };
     });
-    ok(!!bd, `[${l.code}] offer backdrop exists`);
-    if (bd) {
-      ok(bd.blur === "blur(1px)", `[${l.code}] offer backdrop blur is 1px`, bd.blur);
-      ok(/^rgba?\(/.test(bd.bg), `[${l.code}] offer backdrop dims the page`, bd.bg);
-    }
+    /* A previous step in this page's run may already have closed the card, which
+       swaps it for the bar. Asserting the card specifically made suites fail for
+       test order alone. */
+    ok(offer.hasCard || offer.hasBar, `[${l.code}] an offer surface is mounted`);
+    if (offer.hasCard) ok(offer.pointerThrough === true,
+      `[${l.code}] the page stays clickable through the card`);
+    ok(!offer.backdrop, `[${l.code}] offer has no backdrop`);
+    ok(offer.scrolled, `[${l.code}] the page still scrolls with the offer open`);
+    ok(offer.bodyOverflow !== "hidden", `[${l.code}] offer does not lock the scroll`, offer.bodyOverflow);
   }
 
   ok(errors.length === 0, `[${l.code}] no page errors`, errors.join(" | ").slice(0, 300));
