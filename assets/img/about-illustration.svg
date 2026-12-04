@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Il·lustració d'una botiga amb prestatges plens i un taulell">
+  <title>Il·lustració d'una botiga amb prestatges plens i un taulell</title>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcfaf8"/>
+      <stop offset="1" stop-color="#faf8f4"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfb49f"/>
+      <stop offset="1" stop-color="#968d7d"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ebe7de"/>
+      <stop offset="1" stop-color="#d9d0bf"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9d7133"/>
+      <stop offset="1" stop-color="#6c4d23"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+
+  <!-- floor -->
+  <rect y="452" width="800" height="148" fill="url(#floor)"/>
+  <path d="M0 452h800" stroke="#353430" stroke-width="2"/>
+
+  <!-- window with daylight -->
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#9e9584" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#9e9584" stroke-width="7"/>
+  <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
+
+  <!-- picture on the wall -->
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#ebe9e5" stroke="#9e9584" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#e1c7a2"/>
+  <circle cx="676" cy="132" r="10" fill="#c08a3e"/>
+
+  <!-- shelving -->
+  <g>
+    <rect x="368" y="150" width="300" height="14" rx="4" fill="#9d7133"/>
+    <rect x="368" y="238" width="300" height="14" rx="4" fill="#9d7133"/>
+    <rect x="368" y="326" width="300" height="14" rx="4" fill="#9d7133"/>
+    <rect x="368" y="164" width="12" height="176" fill="#6c4d23"/>
+    <rect x="656" y="164" width="12" height="176" fill="#6c4d23"/>
+  </g>
+  <g stroke="#353430" stroke-width="2.5">
+    
+      <rect x="392" y="106" width="40" height="44" rx="4" fill="#faf8f4"/>
+      <rect x="392" y="198" width="40" height="40" rx="4" fill="#d5b280"/>
+      <rect x="392" y="288" width="40" height="38" rx="4" fill="#faf8f4"/>
+      <rect x="448" y="110" width="40" height="44" rx="4" fill="#e1c7a2"/>
+      <rect x="448" y="204" width="40" height="40" rx="4" fill="#faf8f4"/>
+      <rect x="448" y="292" width="40" height="38" rx="4" fill="#faf8f4"/>
+      <rect x="504" y="114" width="40" height="44" rx="4" fill="#faf8f4"/>
+      <rect x="504" y="198" width="40" height="40" rx="4" fill="#d5b280"/>
+      <rect x="504" y="296" width="40" height="38" rx="4" fill="#faf8f4"/>
+      <rect x="560" y="106" width="40" height="44" rx="4" fill="#e1c7a2"/>
+      <rect x="560" y="204" width="40" height="40" rx="4" fill="#faf8f4"/>
+      <rect x="560" y="288" width="40" height="38" rx="4" fill="#faf8f4"/>
+      <rect x="616" y="110" width="40" height="44" rx="4" fill="#faf8f4"/>
+      <rect x="616" y="198" width="40" height="40" rx="4" fill="#d5b280"/>
+      <rect x="616" y="292" width="40" height="38" rx="4" fill="#faf8f4"/>
+  </g>
+  <!-- counter -->
+  <rect x="356" y="378" width="130" height="18" rx="6" fill="#9d7133"/>
+  <path d="M366 396h110v92H366Z" fill="url(#counter)"/>
+  <rect x="392" y="330" width="52" height="42" rx="6" fill="#191814"/>
+  <rect x="400" y="338" width="36" height="16" rx="3" fill="#c08a3e"/>
+  <!-- plant -->
+  <g>
+    <path d="M726 452v-40" stroke="#6f5024" stroke-width="4"/>
+    <path d="M726 422c-20-8-28-24-26-38 16 2 26 14 26 28Z" fill="#a97937"/>
+    <path d="M726 410c18-10 26-26 24-38-14 2-24 14-24 28Z" fill="#cea468"/>
+    <path d="M708 452h36l-6 28h-24Z" fill="#6c4d23"/>
+  </g>
+</svg>
