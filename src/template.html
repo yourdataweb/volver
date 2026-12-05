@@ -110,7 +110,9 @@
         <li><a class="nav__link" href="#botiga">{{t.nav.s1}}</a></li>
         <li><a class="nav__link" href="#productes">{{t.nav.s2}}</a></li>
         <li><a class="nav__link" href="#comcomprar">{{t.nav.s3}}</a></li>
+        {{#if t.aside}}
         <li><a class="nav__link" href="#taulell">{{t.nav.s4}}</a></li>
+        {{/if}}
         <li><a class="nav__link" href="#opinions">{{t.nav.s5}}</a></li>
       </ul>
     </nav>
@@ -168,19 +170,28 @@
             {{t.hero.ctaSecondary}}
           </a>
         </div>
+        <!-- Each fact is optional: a business with no third fact used to print the
+             icon with an empty label beside it. The row exists only when its text
+             does, so a missing fact leaves no orphan glyph and no empty cell. -->
         <ul class="hero__facts">
+          {{#if t.hero.fact1}}
           <li>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.5 12h-13L4 8Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>
             <span>{{t.hero.fact1}}</span>
           </li>
+          {{/if}}
+          {{#if t.hero.fact2}}
           <li>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             <span>{{t.hero.fact2}}</span>
           </li>
+          {{/if}}
+          {{#if t.hero.fact3}}
           <li>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
             <span>{{t.hero.fact3}}</span>
           </li>
+          {{/if}}
         </ul>
       </div>
     </div>
@@ -264,6 +275,7 @@
     </div>
   </section>
 
+  {{#if t.aside}}
   <section class="section section--deep shop__aside" id="taulell" aria-labelledby="taulell-title">
     <div class="wrap">
       <div class="shop__asideGrid">
@@ -285,6 +297,7 @@
       </div>
     </div>
   </section>
+  {{/if}}
 
   <section class="section" id="opinions" aria-labelledby="opinions-title">
     <div class="wrap">
